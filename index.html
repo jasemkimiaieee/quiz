@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fa-IR" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ES8 Project</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="shortcut icon" href="./icon.svg" type="image/svg">
+</head>
+
+<body>
+    <div class="question-box">
+        <span class="question-numbers"></span>
+        <h2 class="header">Quiz</h2>
+        <span class="question-container">
+            🤔سوال:
+            <span class="question">
+                <!-- Loaded From Js -->
+            </span>
+        </span>
+        <div class="answer-container">
+            <!-- Loaded From Js -->
+        </div>
+        <button class="continue" disabled>بررسی پاسخ</button>
+    </div>
+    <div class="result result--hidden">
+        <div class="result-content">
+            امتیاز شما:
+            <span class="user-score">0</span>
+            از
+            <span class="all-score">10</span>
+            <button class="back">بازگشت</button>
+        </div>
+    </div>
+
+    <div id="loader">
+        <div class="one"></div>
+        <div class="two"></div>
+        <div class="three"></div>
+    </div>
+</body>
+<script src="index.js"></script>
+
+</html>
